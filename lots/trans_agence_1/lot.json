@@ -1,0 +1,43 @@
+{
+ "id": "trans_agence_1",
+ "type": "",
+ "marque": "shopify",
+ "titre": "Transitions d'agence — shopify",
+ "auteur": "références",
+ "question": "Quelles transitions garder ? (chacune réglée sur la mesure de sa vidéo d'agence)",
+ "cree": "2026-11-29T23:38:27+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "shopify · piece · agence:Elevia 20,6 s (pivot comme une pièce, 6 images ; reflet 16 images après)",
+   "video": "001.mp4",
+   "options": {
+    "transition": "piece"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "shopify · fenetre · agence:Scalead 3,4 s (la scène rétrécit en 6 images dans une fenêtre sur fond nuit)",
+   "video": "002.mp4",
+   "options": {
+    "transition": "fenetre"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "shopify · traits · agence:Upster 2,9 s (barres lumineuses floues qui entrent par les bords puis deviennent l'objet en 4 images)",
+   "video": "003.mp4",
+   "options": {
+    "transition": "traits"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "shopify · colonne · agence:Whoscale 5,3 s (colonne qui remplit l'écran en 2 images, vire au blanc en 2, texte trop grand qui se pose en 4)",
+   "video": "004.mp4",
+   "options": {
+    "transition": "colonne"
+   }
+  }
+ ]
+}
