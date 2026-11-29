@@ -1,0 +1,35 @@
+{
+ "id": "recherche_style",
+ "type": "",
+ "marque": "linear",
+ "titre": "recherche — style",
+ "auteur": "logos (Opus) — B11 Reaply",
+ "question": "Quelle barre de recherche garder : seule, avec mot géant derrière, ou empilées ?",
+ "cree": "2026-11-29T23:49:57+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "linear · barre",
+   "video": "001.mp4",
+   "options": {
+    "recherche.style": "barre"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "linear · geant",
+   "video": "002.mp4",
+   "options": {
+    "recherche.style": "geant"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "linear · pile",
+   "video": "003.mp4",
+   "options": {
+    "recherche.style": "pile"
+   }
+  }
+ ]
+}
