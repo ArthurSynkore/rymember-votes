@@ -1,0 +1,38 @@
+{
+ "id": "trans_nuee",
+ "type": "",
+ "marque": "shopify",
+ "titre": "Transition « nuee » : palette — shopify",
+ "auteur": "lot_transition",
+ "question": "Quelle valeur de « palette » pour la transition « nuee » ?",
+ "cree": "2026-11-29T23:48:43+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "shopify · nuee · palette marque",
+   "video": "001.mp4",
+   "options": {
+    "transition": "nuee",
+    "nuee.palette": "marque"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "shopify · nuee · palette chaude",
+   "video": "002.mp4",
+   "options": {
+    "transition": "nuee",
+    "nuee.palette": "chaude"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "shopify · nuee · palette froide",
+   "video": "003.mp4",
+   "options": {
+    "transition": "nuee",
+    "nuee.palette": "froide"
+   }
+  }
+ ]
+}
