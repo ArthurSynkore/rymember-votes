@@ -1,0 +1,27 @@
+{
+ "id": "meca_mot_cle_fond",
+ "type": "",
+ "marque": "leslipfrancais",
+ "titre": "Mot-clé (F3) — fond sombre ou clair",
+ "auteur": "Réalisateur (Opus)",
+ "question": "Pour ce mot-clé, quel fond gardes-tu ?",
+ "cree": "2026-11-29T23:34:08+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "leslipfrancais · sombre",
+   "video": "001.mp4",
+   "options": {
+    "mot_cle.fond": "sombre"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "leslipfrancais · clair",
+   "video": "002.mp4",
+   "options": {
+    "mot_cle.fond": "clair"
+   }
+  }
+ ]
+}

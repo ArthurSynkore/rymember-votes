@@ -1,0 +1,47 @@
+{
+ "id": "compteur_style",
+ "type": "",
+ "marque": "discord",
+ "titre": "compteur (modèle styles) — style",
+ "auteur": "logos (Opus) — chiffres et compteurs",
+ "question": "Quel style de compteur garder (halo, pastille, géant, rouleaux) ?",
+ "cree": "2026-11-29T23:16:08+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "discord · halo",
+   "video": "001.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.style": "halo"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "discord · pastille",
+   "video": "002.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.style": "pastille"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "discord · geant",
+   "video": "003.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.style": "geant"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "discord · rouleaux",
+   "video": "004.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.style": "rouleaux"
+   }
+  }
+ ]
+}

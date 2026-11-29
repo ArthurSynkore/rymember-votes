@@ -1,0 +1,50 @@
+{
+ "id": "titre_entree",
+ "marque": "airbnb",
+ "titre": "titre — entree",
+ "auteur": "titres (Opus)",
+ "question": "Quel entree garder pour le plan titre ?",
+ "cree": "2026-11-29T23:06:51+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "airbnb · dechiffrage",
+   "video": "001.mp4",
+   "options": {
+    "titre.entree": "dechiffrage"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb · roulement",
+   "video": "002.mp4",
+   "options": {
+    "titre.entree": "roulement"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "airbnb · lignes_masque",
+   "video": "003.mp4",
+   "options": {
+    "titre.entree": "lignes_masque"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "airbnb · interlettre",
+   "video": "004.mp4",
+   "options": {
+    "titre.entree": "interlettre"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "airbnb · cascade",
+   "video": "005.mp4",
+   "options": {
+    "titre.entree": "cascade"
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "titre_habillage",
+ "type": "",
+ "marque": "duolingo",
+ "titre": "titre — habillage",
+ "auteur": "titres (Opus)",
+ "question": "Quel habillage garder pour le plan titre ?",
+ "cree": "2026-11-29T23:21:03+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "duolingo · aucun",
+   "video": "001.mp4",
+   "options": {
+    "titre.habillage": "aucun"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "duolingo · etiquette",
+   "video": "002.mp4",
+   "options": {
+    "titre.habillage": "etiquette"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "duolingo · recherche",
+   "video": "003.mp4",
+   "options": {
+    "titre.habillage": "recherche"
+   }
+  }
+ ]
+}

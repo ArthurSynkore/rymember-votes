@@ -1,0 +1,35 @@
+{
+ "id": "meca_frappe_mode",
+ "type": "",
+ "marque": "discord",
+ "titre": "Frappe (F1) — sens d'entrée des lettres",
+ "auteur": "Réalisateur (Opus)",
+ "question": "Quel sens d'entrée des lettres gardes-tu (haut, bas, arc) ?",
+ "cree": "2026-11-29T23:14:19+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "discord · haut",
+   "video": "001.mp4",
+   "options": {
+    "frappe.mode": "haut"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "discord · bas",
+   "video": "002.mp4",
+   "options": {
+    "frappe.mode": "bas"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "discord · arc",
+   "video": "003.mp4",
+   "options": {
+    "frappe.mode": "arc"
+   }
+  }
+ ]
+}

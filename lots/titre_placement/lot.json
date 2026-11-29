@@ -1,0 +1,43 @@
+{
+ "id": "titre_placement",
+ "type": "",
+ "marque": "dropbox",
+ "titre": "titre — placement",
+ "auteur": "titres (Opus)",
+ "question": "Quel placement garder pour le plan titre ?",
+ "cree": "2026-11-29T23:20:15+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "dropbox · centre",
+   "video": "001.mp4",
+   "options": {
+    "titre.placement": "centre"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "dropbox · haut",
+   "video": "002.mp4",
+   "options": {
+    "titre.placement": "haut"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "dropbox · gauche",
+   "video": "003.mp4",
+   "options": {
+    "titre.placement": "gauche"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "dropbox · bas_gauche",
+   "video": "004.mp4",
+   "options": {
+    "titre.placement": "bas_gauche"
+   }
+  }
+ ]
+}

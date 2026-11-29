@@ -1,0 +1,58 @@
+{
+ "id": "fond_type",
+ "marque": "airbnb",
+ "titre": "Fonds vivants — quel type de fond ?",
+ "auteur": "page de vote (fonds et thèmes)",
+ "question": "Quel type de fond est au niveau agence ? (seul le type change, couleur tirée de la marque)",
+ "cree": "2026-11-29T23:02:52+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "airbnb · lueur",
+   "video": "001.mp4",
+   "options": {
+    "fond.type": "lueur"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb · aurore",
+   "video": "002.mp4",
+   "options": {
+    "fond.type": "aurore"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "airbnb · grille",
+   "video": "003.mp4",
+   "options": {
+    "fond.type": "grille"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "airbnb · grain",
+   "video": "004.mp4",
+   "options": {
+    "fond.type": "grain"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "airbnb · degrade",
+   "video": "005.mp4",
+   "options": {
+    "fond.type": "degrade"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "airbnb · verre",
+   "video": "006.mp4",
+   "options": {
+    "fond.type": "verre"
+   }
+  }
+ ]
+}

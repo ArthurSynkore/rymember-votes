@@ -1,0 +1,29 @@
+{
+ "id": "compteur_sens",
+ "type": "",
+ "marque": "lemlist",
+ "titre": "compteur — sens",
+ "auteur": "logos (Opus)",
+ "question": "Compteur : le nombre qui monte ou le décompte (Shipper 45 → 1) ?",
+ "cree": "2026-11-29T23:31:10+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "lemlist · styles · monte",
+   "video": "001.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.sens": "monte"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "lemlist · styles · descend",
+   "video": "002.mp4",
+   "options": {
+    "compteur.modele": "styles",
+    "compteur.styles.sens": "descend"
+   }
+  }
+ ]
+}

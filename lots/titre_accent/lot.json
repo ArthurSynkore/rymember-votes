@@ -1,0 +1,42 @@
+{
+ "id": "titre_accent",
+ "marque": "airbnb_da",
+ "titre": "titre — accent",
+ "auteur": "titres (Opus)",
+ "question": "Quel accent garder pour le plan titre ?",
+ "cree": "2026-11-29T23:06:53+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "airbnb_da · surligneur",
+   "video": "001.mp4",
+   "options": {
+    "titre.accent": "surligneur"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · couleur",
+   "video": "002.mp4",
+   "options": {
+    "titre.accent": "couleur"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "airbnb_da · contour",
+   "video": "003.mp4",
+   "options": {
+    "titre.accent": "contour"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "airbnb_da · aucun",
+   "video": "004.mp4",
+   "options": {
+    "titre.accent": "aucun"
+   }
+  }
+ ]
+}

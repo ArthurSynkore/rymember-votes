@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RYMEMBER — Votes</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE : salle de montage, rapide, zéro bavardage
+   IDEA : la table de tri des rushes — chaque plan passe, on garde ou on jette
+   PICTURE : la grille de plans qui tournent en boucle
+   COLOUR and TYPE : fond quasi noir, blanc, vert gardé / rouge jeté, accent ambre pour les propositions ; Inter
+   LAYOUT : barre des lots en haut (défile), propositions du lot, grille de cartes ; 1 colonne sur téléphone */
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#0c0d0f);--card:light-dark(#fff,#16181b);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#8d9096);--line:light-dark(#e1e1dd,#26292d);--oui:#1f9d55;--non:#d33b3b;--prop:light-dark(#8a5a00,#f0b429)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{padding:18px max(4vw,14px) 6px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+.total{color:var(--mute);font-size:15px}.total b{color:var(--ink)}
+.lots{display:flex;gap:8px;overflow-x:auto;padding:10px max(4vw,14px) 12px;scroll-snap-type:x proximity}
+.chip{flex:none;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 14px;min-height:44px;cursor:pointer;font:inherit;color:var(--ink);text-align:left;max-width:260px}
+.chip small{color:var(--mute);font-size:13px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] small{color:inherit;opacity:.75}
+.chip.fini{opacity:.55}
+.neuf{display:inline-block;background:var(--oui);color:#fff;border-radius:6px;padding:0 6px;font-size:12px;font-weight:700;margin-left:6px}
+.titre b{color:var(--ink);font-size:17px}
+.tete{padding:4px max(4vw,14px) 10px}
+.tete h2{font-size:22px;line-height:1.2;margin:0 0 2px}
+.tete p{margin:0;color:var(--mute);font-size:15px}
+.props{margin:12px max(4vw,14px) 14px;border:1px solid var(--prop);border-radius:14px;padding:12px 14px}
+.props h3{margin:0 0 8px;font-size:15px;color:var(--prop)}
+.prop{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line)}
+.prop:first-of-type{border-top:0}
+.prop span{flex:1;font-size:15px}
+.ok{flex:none;min-height:40px;min-width:92px;border-radius:10px;border:1px solid var(--prop);background:transparent;color:var(--prop);font:inherit;font-weight:600;cursor:pointer}
+.ok[aria-pressed=true]{background:var(--prop);color:var(--bg)}
+.barre{display:flex;flex-wrap:wrap;gap:8px;padding:0 max(4vw,14px) 12px}
+.filtre{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font:inherit;color:var(--ink)}
+.filtre[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;padding:0 max(4vw,14px) 30px}
+.carte{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.carte.oui{box-shadow:0 0 0 2px var(--oui) inset;border-color:var(--oui)}.carte.non{border-color:var(--non);opacity:.5}
+.ecran{position:relative;aspect-ratio:16/9;background:#000}
+.ecran video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.num{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.65);color:#fff;font-weight:800;font-size:18px;border-radius:8px;padding:2px 10px}
+.titre{padding:10px 12px 0;font-size:14px;color:var(--mute)}
+details.opts{padding:4px 12px 0;font-size:13px;color:var(--mute)}
+details.opts summary{cursor:pointer;min-height:28px}
+.opt{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 3px 2px 0}
+.opt b{color:var(--ink);font-weight:600}
+.pouces{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 12px 6px}
+.curseur{display:flex;align-items:center;gap:10px;padding:2px 12px 8px;font-size:14px;color:var(--mute)}
+.curseur input{flex:1;accent-color:var(--ink);min-height:36px}
+.curseur b{min-width:3.2em;text-align:right;color:var(--ink)}
+.pouce{min-height:52px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.pouce.haut[aria-pressed=true]{background:var(--oui);border-color:var(--oui);color:#fff}
+.pouce.bas[aria-pressed=true]{background:var(--non);border-color:var(--non);color:#fff}
+.pouce.mid[aria-pressed=true]{background:var(--mute);border-color:var(--mute);color:#fff}
+.carte.mid{border-color:var(--mute)}
+.comm{margin:0 12px 12px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-height:44px}
+button:focus-visible,.comm:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+.suivant{display:block;margin:0 auto 40px;min-height:52px;padding:0 26px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);font:inherit;font-weight:800;cursor:pointer}
+.etat{padding:0 max(4vw,14px) 8px;color:var(--mute);font-size:14px;min-height:1em}
+.vide{padding:30px max(4vw,14px);color:var(--mute)}
+.liens{padding:0 max(4vw,14px) 30px;font-size:14px;color:var(--mute)}.liens a{color:inherit}
+</style></head><body>
+<header><h1>Votes du moteur</h1><span class="total" id="total">Chargement…</span></header>
+<nav class="lots" id="lots" aria-label="Lots à voter"></nav>
+<section class="tete" id="tete"></section>
+<div class="barre"><button class="filtre" id="fReste" aria-pressed="true">Pas encore votés</button><button class="filtre" id="fTous" aria-pressed="false">Tous</button></div>
+<div class="etat" id="etat"></div>
+<main class="grille" id="grille"></main>
+<div id="bas"></div>
+<p class="liens" id="liens"></p>
+<script>
+{
+const WEBHOOK = 'https://n8n.webstorm.fr/webhook/rymember-vote';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const n3 = n => String(n).padStart(3, '0');
+const cle = (id, num) => `${id}__${n3(num)}`;
+const varie = items => { const ks = new Set(); items.forEach(i => Object.keys(i.options || {}).forEach(k => ks.add(k)));
+  return [...ks].filter(k => k !== 'plan' && new Set(items.map(i => (i.options || {})[k])).size > 1); };
+const heure = c => { const d = new Date(c); return isNaN(d) ? '' : d.toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit' }); };
+const neuf = c => Date.now() - new Date(c) < 3600e3;
+let lots = [], lot = null, votes = {}, locaux = {}, filtre = 'reste', voirFinis = false;
+try { locaux = JSON.parse(localStorage.getItem('rym_votes') || '{}'); } catch (e) {}
+const garder = () => { try { localStorage.setItem('rym_votes', JSON.stringify(locaux)); } catch (e) {} };
+const vote = k => locaux[k] && (!votes[k] || locaux[k].at >= (votes[k].at || 0)) ? locaux[k] : votes[k];
+const resteDe = m => m.items.filter(i => !vote(cle(m.id, i.num))).length;
+
+function rendre() {
+  let tot = 0;
+  const visibles = lots.filter(m => voirFinis || resteDe(m) || (lot && lot.id === m.id));
+  const finis = lots.filter(m => !resteDe(m)).length;
+  $('lots').innerHTML = visibles.map(m => { const r = resteDe(m); tot += r;
+    return `<button class="chip ${r ? '' : 'fini'}" data-id="${esc(m.id)}" aria-pressed="${!!lot && lot.id === m.id}"><span>${m.type === 'test' ? '<span class="neuf" style="background:var(--prop);margin:0 6px 0 0">test</span>' : ''}${esc(m.titre || m.id)}${neuf(m.cree) ? '<span class="neuf">nouveau</span>' : ''}</span><small>${esc(heure(m.cree))} · ${r ? r + ' à voter' : 'tout voté'}</small></button>`; }).join('')
+    + (finis ? `<button class="chip" id="voirFinis">${voirFinis ? 'Masquer' : 'Voir'} les ${finis} lots finis<small>archivés</small></button>` : '');
+  lots.forEach(m => { if (!visibles.includes(m)) tot += resteDe(m); });
+  $('total').innerHTML = `<b>${tot}</b> plans à voter`;
+  if (!lot) { $('tete').innerHTML = ''; $('grille').innerHTML = '<p class="vide">Aucun lot pour l\'instant. La page se met à jour toute seule.</p>'; $('bas').innerHTML = ''; return; }
+  const vk = lot.type === 'test' ? null : varie(lot.items)[0];
+  $('tete').innerHTML = `<h2>${esc(lot.titre || lot.id)}</h2><p>${esc(lot.question || (vk ? 'Quel ' + vk + ' garder ?' : ''))} · ${esc(lot.marque || '')} · arrivé ${esc(heure(lot.cree))} · ${esc(lot.auteur || '')}</p>`;
+  const vs = lot.items.filter(v => filtre === 'tous' || !vote(cle(lot.id, v.num)));
+  $('grille').innerHTML = vs.length ? vs.map(v => { const x = vote(cle(lot.id, v.num)), c = x ? x.commentaire || '' : '';
+    const opts = Object.entries(v.options || {}).map(([a, b]) => `<span class="opt">${esc(a)} <b>${esc(b)}</b></span>`).join('');
+    return `<article class="carte ${!x ? '' : x.vote > 0.2 ? 'oui' : x.vote < -0.2 ? 'non' : 'mid'}">
+      <div class="ecran"><video data-src="${esc(v.video)}" muted loop playsinline preload="none"></video><span class="num">${v.num}</span></div>
+      <div class="titre">${vk ? `${esc(vk)} : <b>${esc((v.options || {})[vk])}</b>` : esc(v.titre)}</div>${opts ? `<details class="opts"><summary>Réglages</summary>${opts}</details>` : ''}
+      <div class="pouces"><button class="pouce bas" data-n="${v.num}" data-v="-1" aria-pressed="${!!x && x.vote === -1}">Jeter</button><button class="pouce mid" data-n="${v.num}" data-v="0" aria-pressed="${!!x && x.vote === 0}">Bof</button><button class="pouce haut" data-n="${v.num}" data-v="1" aria-pressed="${!!x && x.vote === 1}">Garder</button></div>
+      <label class="curseur">Nul<input type="range" class="note" data-n="${v.num}" min="-1" max="1" step="0.1" value="${x ? x.vote : 0}" aria-label="Note du plan ${v.num}">Agence<b>${x ? (x.vote > 0 ? '+' : '') + Number(x.vote).toFixed(1) : '—'}</b></label>
+      <input class="comm" data-n="${v.num}" placeholder="Commentaire (facultatif)" value="${esc(c)}" aria-label="Commentaire sur le plan ${v.num}"></article>`; }).join('')
+    : '<p class="vide">Tout est voté sur ce lot.</p>';
+  const suite = lots.find(m => m.id !== lot.id && resteDe(m));
+  $('bas').innerHTML = !vs.length && suite ? `<button class="suivant" data-id="${esc(suite.id)}">Lot suivant : ${esc(suite.titre || suite.id)}</button>` : '';
+  document.querySelectorAll('.ecran video').forEach(v => lecteur.observe(v));
+}
+const lecteur = new IntersectionObserver(es => es.forEach(e => { const v = e.target;
+  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '200px' });
+
+async function ecrire(num, maj) {
+  const k = cle(lot.id, num), v = lot.items.find(i => i.num === num), avant = vote(k) || {};
+  const d = Object.assign({ lot: lot.id, num, options: v.options || {}, vote: 0, commentaire: '' }, avant, maj, { at: Date.now() });
+  locaux[k] = d; garder(); rendre();
+  try { const r = await fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+    $('etat').textContent = r.ok ? '' : 'Vote non envoyé (serveur), il est gardé sur ce téléphone, réessaie.'; }
+  catch (e) { $('etat').textContent = 'Vote non envoyé (réseau), il est gardé sur ce téléphone, réessaie.'; }
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('#voirFinis')) { voirFinis = !voirFinis; return rendre(); }
+  const c = e.target.closest('.chip, .suivant'); if (c) { lot = lots.find(m => m.id === c.dataset.id) || lot; rendre(); return scrollTo({ top: 0 }); }
+  const p = e.target.closest('.pouce'); if (p) return ecrire(+p.dataset.n, { vote: +p.dataset.v });
+});
+document.addEventListener('change', e => { const t = e.target.closest('.comm'); if (t) ecrire(+t.dataset.n, { commentaire: t.value.trim() });
+  const r = e.target.closest('.note'); if (r) ecrire(+r.dataset.n, { vote: Math.round(+r.value * 10) / 10 }); });
+document.addEventListener('input', e => { const r = e.target.closest('.note'); if (r) r.parentElement.querySelector('b').textContent = (+r.value > 0 ? '+' : '') + (+r.value).toFixed(1); });
+$('fReste').addEventListener('click', () => { filtre = 'reste'; $('fReste').setAttribute('aria-pressed', 'true'); $('fTous').setAttribute('aria-pressed', 'false'); rendre(); });
+$('fTous').addEventListener('click', () => { filtre = 'tous'; $('fTous').setAttribute('aria-pressed', 'true'); $('fReste').setAttribute('aria-pressed', 'false'); rendre(); });
+
+async function charger(premiere) {
+  try { const x = await (await fetch('index.json?t=' + Date.now(), { cache: 'no-store' })).json();
+    lots = x.lots || []; votes = x.votes || {};
+    if (lot) lot = lots.find(m => m.id === lot.id) || lot;
+    if (premiere || !lot) lot = lots.find(m => resteDe(m)) || lots[0] || null;
+    rendre();
+  } catch (e) { if (premiere) $('total').textContent = 'Index introuvable pour l\'instant.'; }
+}
+charger(true); setInterval(() => { if (!document.activeElement || !document.activeElement.classList.contains('comm')) charger(false); }, 60000);
+}
+</script>
+</body></html>
