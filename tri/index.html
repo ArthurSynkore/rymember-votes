@@ -5554,7 +5554,7 @@ const WEBHOOK = 'https://n8n.webstorm.fr/webhook/rymember-vote';   // workflow n
 let V = {};   // verdicts : id -> {verdict, commentaire, quand, statut}
 try { V = JSON.parse(localStorage.getItem('rym_tri') || '{}'); } catch (e) {}
 const cle = id => id.replace(/[^A-Za-z0-9_-]/g, '_');
-const refaite = it => V[it.id] && D.refaites[it.id] && D.refaites[it.id] > V[it.id].quand;   // refaite après le verdict → à revoir
+const refaite = it => !!(V[it.id] && D.refaites[it.id] && D.refaites[it.id] > V[it.id].quand);   // refaite après le verdict → à revoir
 const aTrier = it => !V[it.id] || refaite(it);
 const FILTRES = { a_trier: ['À trier', aTrier], garder: ['Gardé', it => V[it.id]?.verdict === 'garder'], modifier: ['À modifier', it => V[it.id]?.verdict === 'modifier' && !refaite(it)],
   enlever: ['Enlevé', it => V[it.id]?.verdict === 'enlever'], tout: ['Tout', () => true] };
@@ -5659,7 +5659,7 @@ $('exp').onclick = async () => { try { await navigator.clipboard.writeText(JSON.
     const x = await (await fetch('../index.json?t=' + Date.now(), { cache: 'no-store' })).json();
     for (const v of Object.values(x.votes || {})) { const o = v.options || {}; if (!o.tri || !o.id) continue;
       const q = new Date(v.at).toISOString(); if (!V[o.id] || V[o.id].quand <= q) V[o.id] = { id: o.id, titre: o.titre, verdict: o.verdict, commentaire: v.commentaire || '', quand: q }; }
-    if (aTrier(D.items[idx]) === false) idx = Math.max(0, D.items.findIndex(aTrier));
+    if (!aTrier(D.items[idx])) idx = Math.max(0, D.items.findIndex(aTrier));
     charger();
   } catch (e) { $('statut').textContent = 'Verdicts du dépôt non chargés : ceux de cet appareil seulement.'; }
 })();
