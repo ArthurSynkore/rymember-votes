@@ -1,0 +1,91 @@
+{
+ "id": "revote_preuves",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Revote — chiffres et preuves",
+ "auteur": "page de vote (revote général)",
+ "question": "Ce plan, dans sa version de référence, est-il à garder ? (Jeter = en trop ou mal fait)",
+ "cree": "2026-11-30T00:36:53+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "twitch · chiffre",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "chiffre"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "yuka · compteur",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "compteur"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "airbnb_da · jauge",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "jauge"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "bigmamma · cartes_chiffres",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "cartes_chiffres"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "duolingo · note_etoiles",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "note_etoiles"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "lemlist · avis_defilent",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "avis_defilent"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "leslipfrancais · logos_clients",
+   "video": "007.mp4",
+   "options": {
+    "mecanique": "logos_clients"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "linear · liste",
+   "video": "008.mp4",
+   "options": {
+    "mecanique": "liste"
+   }
+  },
+  {
+   "num": 9,
+   "titre": "nomadia · avant_apres",
+   "video": "009.mp4",
+   "options": {
+    "mecanique": "avant_apres"
+   }
+  },
+  {
+   "num": 10,
+   "titre": "pennylane · volet",
+   "video": "010.mp4",
+   "options": {
+    "mecanique": "volet"
+   }
+  }
+ ]
+}
