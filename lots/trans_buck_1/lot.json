@@ -1,0 +1,43 @@
+{
+ "id": "trans_buck_1",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Transitions d'agence",
+ "auteur": "références",
+ "question": "Quelles transitions garder ? (chacune réglée sur la mesure de sa vidéo d'agence)",
+ "cree": "2026-11-30T00:02:02+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "netflix · chevrons · agence:BUCK Google Vids 5,90 s (file de chevrons en dégradé qui grandissent, le dernier couvre l'écran ; 27 images)",
+   "video": "001.mp4",
+   "options": {
+    "transition": "chevrons"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "nomadia · caret · agence:BUCK Google Vids 34,97 s (tout s'efface, le curseur texte seul clignote 0,33 s, puis la frappe reprend)",
+   "video": "002.mp4",
+   "options": {
+    "transition": "caret"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "pennylane · retrait · agence:BUCK Google Vids 49,15 s (le cadre se rétracte vers un coin, une pastille pousse en face ; 8 images ease-out)",
+   "video": "003.mp4",
+   "options": {
+    "transition": "retrait"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "poilane · mise_au_point · agence:BUCK Google Vids 13,30 s et 57,20 s (arrive flou à 101,4 %, net en 4 images, posé en 14 ; demi-vie 3 images)",
+   "video": "004.mp4",
+   "options": {
+    "transition": "mise_au_point"
+   }
+  }
+ ]
+}
