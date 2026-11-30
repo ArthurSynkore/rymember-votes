@@ -46,7 +46,9 @@ details.opts{padding:4px 12px 0;font-size:13px;color:var(--mute)}
 details.opts summary{cursor:pointer;min-height:28px}
 .opt{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:2px 3px 2px 0}
 .opt b{color:var(--ink);font-weight:600}
-.pouces{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 12px 6px}
+.pouces{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;padding:10px 12px 6px}
+.pouce.retirer{color:var(--non);border-color:var(--non)}.pouce.retirer[aria-pressed=true]{background:#000;border-color:#000;color:#fff}
+.carte.retire{border:2px dashed var(--non);opacity:.65}
 .curseur{display:flex;align-items:center;gap:10px;padding:2px 12px 8px;font-size:14px;color:var(--mute)}
 .curseur input{flex:1;accent-color:var(--ink);min-height:36px}
 .curseur b{min-width:3.2em;text-align:right;color:var(--ink)}
@@ -81,10 +83,15 @@ const varie = items => { const ks = new Set(); items.forEach(i => Object.keys(i.
   return [...ks].filter(k => k !== 'plan' && new Set(items.map(i => (i.options || {})[k])).size > 1); };
 const heure = c => { const d = new Date(c); return isNaN(d) ? '' : d.toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit' }); };
 const neuf = c => Date.now() - new Date(c) < 3600e3;
+const recents = new Set();   // cartes votées pendant cette visite du lot : restent visibles pour ajouter un commentaire
 let lots = [], lot = null, votes = {}, locaux = {}, filtre = 'reste', voirFinis = false;
 try { locaux = JSON.parse(localStorage.getItem('rym_votes') || '{}'); } catch (e) {}
 const garder = () => { try { localStorage.setItem('rym_votes', JSON.stringify(locaux)); } catch (e) {} };
 const vote = k => locaux[k] && (!votes[k] || locaux[k].at >= (votes[k].at || 0)) ? locaux[k] : votes[k];
+// Retirer : vote −1 + repère « [retirer] » en tête du commentaire (passe par n'importe quel webhook) ; le moteur ne tire plus
+// cet élément et le met dans la liste « à refaire » avec le commentaire (tools/a_refaire.py dans rymember-engine).
+const RET = '[retirer] ', estRetire = x => !!x && (x.retirer === true || String(x.commentaire || '').startsWith(RET));
+const sansRet = c => String(c || '').startsWith(RET) ? String(c).slice(RET.length) : String(c || '');
 const resteDe = m => m.items.filter(i => !vote(cle(m.id, i.num))).length;
 
 function rendre() {
@@ -99,15 +106,15 @@ function rendre() {
   if (!lot) { $('tete').innerHTML = ''; $('grille').innerHTML = '<p class="vide">Aucun lot pour l\'instant. La page se met à jour toute seule.</p>'; $('bas').innerHTML = ''; return; }
   const vk = lot.type === 'test' ? null : varie(lot.items)[0];
   $('tete').innerHTML = `<h2>${esc(lot.titre || lot.id)}</h2><p>${esc(lot.question || (vk ? 'Quel ' + vk + ' garder ?' : ''))} · ${esc(lot.marque || '')} · arrivé ${esc(heure(lot.cree))} · ${esc(lot.auteur || '')}</p>`;
-  const vs = lot.items.filter(v => filtre === 'tous' || !vote(cle(lot.id, v.num)));
-  $('grille').innerHTML = vs.length ? vs.map(v => { const x = vote(cle(lot.id, v.num)), c = x ? x.commentaire || '' : '';
+  const vs = lot.items.filter(v => filtre === 'tous' || !vote(cle(lot.id, v.num)) || recents.has(cle(lot.id, v.num)));
+  $('grille').innerHTML = vs.length ? vs.map(v => { const x = vote(cle(lot.id, v.num)), c = x ? sansRet(x.commentaire) : '', ret = estRetire(x);
     const opts = Object.entries(v.options || {}).map(([a, b]) => `<span class="opt">${esc(a)} <b>${esc(b)}</b></span>`).join('');
-    return `<article class="carte ${!x ? '' : x.vote > 0.2 ? 'oui' : x.vote < -0.2 ? 'non' : 'mid'}">
+    return `<article class="carte ${!x ? '' : ret ? 'retire' : x.vote > 0.2 ? 'oui' : x.vote < -0.2 ? 'non' : 'mid'}">
       <div class="ecran"><video data-src="${esc(v.video)}" muted loop playsinline preload="none"></video><span class="num">${v.num}</span></div>
       <div class="titre">${vk ? `${esc(vk)} : <b>${esc((v.options || {})[vk])}</b>` : esc(v.titre)}</div>${opts ? `<details class="opts"><summary>Réglages</summary>${opts}</details>` : ''}
-      <div class="pouces"><button class="pouce bas" data-n="${v.num}" data-v="-1" aria-pressed="${!!x && x.vote === -1}">Jeter</button><button class="pouce mid" data-n="${v.num}" data-v="0" aria-pressed="${!!x && x.vote === 0}">Bof</button><button class="pouce haut" data-n="${v.num}" data-v="1" aria-pressed="${!!x && x.vote === 1}">Garder</button></div>
+      <div class="pouces"><button class="pouce retirer" data-n="${v.num}" data-r="1" aria-pressed="${ret}" title="Plus jamais tiré ; le commentaire sert à le refaire">Retirer</button><button class="pouce bas" data-n="${v.num}" data-v="-1" aria-pressed="${!!x && !ret && x.vote === -1}">Jeter</button><button class="pouce mid" data-n="${v.num}" data-v="0" aria-pressed="${!!x && x.vote === 0}">Bof</button><button class="pouce haut" data-n="${v.num}" data-v="1" aria-pressed="${!!x && x.vote === 1}">Garder</button></div>
       <label class="curseur">Nul<input type="range" class="note" data-n="${v.num}" min="-1" max="1" step="0.1" value="${x ? x.vote : 0}" aria-label="Note du plan ${v.num}">Agence<b>${x ? (x.vote > 0 ? '+' : '') + Number(x.vote).toFixed(1) : '—'}</b></label>
-      <input class="comm" data-n="${v.num}" placeholder="Commentaire (facultatif)" value="${esc(c)}" aria-label="Commentaire sur le plan ${v.num}"></article>`; }).join('')
+      <input class="comm" data-n="${v.num}" placeholder="${ret ? 'Pourquoi retiré ? Ce commentaire sert à le refaire' : 'Commentaire (facultatif)'}" value="${esc(c)}" aria-label="Commentaire sur le plan ${v.num}"></article>`; }).join('')
     : '<p class="vide">Tout est voté sur ce lot.</p>';
   const suite = lots.find(m => m.id !== lot.id && resteDe(m));
   $('bas').innerHTML = !vs.length && suite ? `<button class="suivant" data-id="${esc(suite.id)}">Lot suivant : ${esc(suite.titre || suite.id)}</button>` : '';
@@ -119,18 +126,21 @@ const lecteur = new IntersectionObserver(es => es.forEach(e => { const v = e.tar
 async function ecrire(num, maj) {
   const k = cle(lot.id, num), v = lot.items.find(i => i.num === num), avant = vote(k) || {};
   const d = Object.assign({ lot: lot.id, num, options: v.options || {}, vote: 0, commentaire: '' }, avant, maj, { at: Date.now() });
-  locaux[k] = d; garder(); rendre();
+  locaux[k] = d; recents.add(k); garder(); rendre();
   try { const r = await fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
     $('etat').textContent = r.ok ? '' : 'Vote non envoyé (serveur), il est gardé sur ce téléphone, réessaie.'; }
   catch (e) { $('etat').textContent = 'Vote non envoyé (réseau), il est gardé sur ce téléphone, réessaie.'; }
 }
 document.addEventListener('click', e => {
   if (e.target.closest('#voirFinis')) { voirFinis = !voirFinis; return rendre(); }
-  const c = e.target.closest('.chip, .suivant'); if (c) { lot = lots.find(m => m.id === c.dataset.id) || lot; rendre(); return scrollTo({ top: 0 }); }
-  const p = e.target.closest('.pouce'); if (p) return ecrire(+p.dataset.n, { vote: +p.dataset.v });
+  const c = e.target.closest('.chip, .suivant'); if (c) { lot = lots.find(m => m.id === c.dataset.id) || lot; recents.clear(); rendre(); return scrollTo({ top: 0 }); }
+  const p = e.target.closest('.pouce'); if (!p) return;
+  const n = +p.dataset.n, xv = vote(cle(lot.id, n)), cm = sansRet(xv && xv.commentaire);
+  if (p.dataset.r) { ecrire(n, { vote: -1, retirer: true, commentaire: RET + cm }); const f = document.querySelector(`.comm[data-n="${n}"]`); if (f && !cm) f.focus(); return; }
+  ecrire(n, { vote: +p.dataset.v, retirer: false, commentaire: cm });
 });
-document.addEventListener('change', e => { const t = e.target.closest('.comm'); if (t) ecrire(+t.dataset.n, { commentaire: t.value.trim() });
-  const r = e.target.closest('.note'); if (r) ecrire(+r.dataset.n, { vote: Math.round(+r.value * 10) / 10 }); });
+document.addEventListener('change', e => { const t = e.target.closest('.comm'); if (t) { const n = +t.dataset.n, x = vote(cle(lot.id, n)); ecrire(n, { commentaire: (estRetire(x) ? RET : '') + t.value.trim() }); }
+  const r = e.target.closest('.note'); if (r) { const n = +r.dataset.n, x = vote(cle(lot.id, n)); ecrire(n, { vote: Math.round(+r.value * 10) / 10, retirer: false, commentaire: sansRet(x && x.commentaire) }); } });
 document.addEventListener('input', e => { const r = e.target.closest('.note'); if (r) r.parentElement.querySelector('b').textContent = (+r.value > 0 ? '+' : '') + (+r.value).toFixed(1); });
 $('fReste').addEventListener('click', () => { filtre = 'reste'; $('fReste').setAttribute('aria-pressed', 'true'); $('fTous').setAttribute('aria-pressed', 'false'); rendre(); });
 $('fTous').addEventListener('click', () => { filtre = 'tous'; $('fTous').setAttribute('aria-pressed', 'true'); $('fReste').setAttribute('aria-pressed', 'false'); rendre(); });
