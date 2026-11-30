@@ -1,0 +1,59 @@
+{
+ "id": "systeme_visuel_looweb",
+ "type": "",
+ "marque": "twitch",
+ "titre": "systeme_visuel — systeme",
+ "auteur": "buck",
+ "question": "Quels systèmes visuels de Looweb garder (pertes, cible, projecteur, frise, mur, choix) ?",
+ "cree": "2026-11-30T00:39:42+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "twitch · courbe_alerte",
+   "video": "001.mp4",
+   "options": {
+    "systeme_visuel.systeme": "courbe_alerte"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "twitch · cible",
+   "video": "002.mp4",
+   "options": {
+    "systeme_visuel.systeme": "cible"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "twitch · projecteur",
+   "video": "003.mp4",
+   "options": {
+    "systeme_visuel.systeme": "projecteur"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "twitch · frise",
+   "video": "004.mp4",
+   "options": {
+    "systeme_visuel.systeme": "frise"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "twitch · mur_sites",
+   "video": "005.mp4",
+   "options": {
+    "systeme_visuel.systeme": "mur_sites"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "twitch · pastilles",
+   "video": "006.mp4",
+   "options": {
+    "systeme_visuel.systeme": "pastilles"
+   }
+  }
+ ]
+}
