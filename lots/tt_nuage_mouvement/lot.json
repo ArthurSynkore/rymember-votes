@@ -1,0 +1,35 @@
+{
+ "id": "tt_nuage_mouvement",
+ "type": "",
+ "marque": "strava",
+ "titre": "nuage — mouvement",
+ "auteur": "titres (Opus)",
+ "question": "Quel mouvement garder pour le plan nuage ?",
+ "cree": "2026-11-30T00:21:16+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "strava · traversee",
+   "video": "001.mp4",
+   "options": {
+    "nuage.mouvement": "traversee"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "strava · orbite",
+   "video": "002.mp4",
+   "options": {
+    "nuage.mouvement": "orbite"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "strava · derive",
+   "video": "003.mp4",
+   "options": {
+    "nuage.mouvement": "derive"
+   }
+  }
+ ]
+}
