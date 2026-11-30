@@ -1,0 +1,35 @@
+{
+ "id": "journal_fin",
+ "type": "",
+ "marque": "qonto",
+ "titre": "journal — fin",
+ "auteur": "titres (Opus)",
+ "question": "Quel fin garder pour le plan journal ?",
+ "cree": "2026-11-30T00:07:15+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "qonto · trou_noir",
+   "video": "001.mp4",
+   "options": {
+    "journal.fin": "trou_noir"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "qonto · defilement",
+   "video": "002.mp4",
+   "options": {
+    "journal.fin": "defilement"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "qonto · fixe",
+   "video": "003.mp4",
+   "options": {
+    "journal.fin": "fixe"
+   }
+  }
+ ]
+}
