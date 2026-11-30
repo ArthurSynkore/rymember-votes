@@ -1,0 +1,27 @@
+{
+ "id": "trans_caracteres",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Transitions d'agence",
+ "auteur": "lot_transition",
+ "question": "Quelles transitions garder ? (chacune réglée sur la mesure de sa vidéo d'agence)",
+ "cree": "2026-11-30T00:06:42+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "qonto · vortex · agence:buck_coinbase_system_update 4,43 s (vortex de code : le plan se tord en tourbillon, 12 images, coupe franche)",
+   "video": "001.mp4",
+   "options": {
+    "transition": "vortex"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "respire · desintegration · agence:buck_coinbase_system_update 24,67 s (colonnes de caractères qui tombent et s'entassent, 0,83 s)",
+   "video": "002.mp4",
+   "options": {
+    "transition": "desintegration"
+   }
+  }
+ ]
+}
