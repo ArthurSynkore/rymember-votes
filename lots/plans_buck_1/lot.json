@@ -1,0 +1,75 @@
+{
+ "id": "plans_buck_1",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "plans_buck_1",
+ "auteur": "références",
+ "question": "Quels plans de BUCK (Google Vids) garder ?",
+ "cree": "2026-11-30T00:28:10+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "respire · generation",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "generation"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "spotify · generation:style=verre",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "generation.style=verre"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "strava · mur",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "mur"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "stripe · mur:sens=bas",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "mur.sens=bas"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "twitch · equipe",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "equipe"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "yuka · equipe:fond=sombre",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "equipe.fond=sombre"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "airbnb_da · decompte",
+   "video": "007.mp4",
+   "options": {
+    "mecanique": "decompte"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "bigmamma · decompte:disque=plein",
+   "video": "008.mp4",
+   "options": {
+    "mecanique": "decompte.disque=plein"
+   }
+  }
+ ]
+}
