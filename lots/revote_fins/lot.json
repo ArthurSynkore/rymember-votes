@@ -1,0 +1,59 @@
+{
+ "id": "revote_fins",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Revote — fonds et fins",
+ "auteur": "page de vote (revote général)",
+ "question": "Ce plan, dans sa version de référence, est-il à garder ? (Jeter = en trop ou mal fait)",
+ "cree": "2026-11-30T00:53:08+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · fond",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "fond"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · fond_vivant",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "fond_vivant"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · fumee_coche",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "fumee_coche"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "duolingo · logo",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "logo"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "lemlist · fin_adresse",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "fin_adresse"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "leslipfrancais · cta",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "cta"
+   }
+  }
+ ]
+}
