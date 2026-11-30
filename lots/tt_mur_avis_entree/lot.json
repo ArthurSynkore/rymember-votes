@@ -1,0 +1,35 @@
+{
+ "id": "tt_mur_avis_entree",
+ "type": "",
+ "marque": "respire",
+ "titre": "mur_avis — entree",
+ "auteur": "titres (Opus)",
+ "question": "Quel entree garder pour le plan mur_avis ?",
+ "cree": "2026-11-30T00:19:34+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "respire · camera",
+   "video": "001.mp4",
+   "options": {
+    "mur_avis.entree": "camera"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "respire · cascade",
+   "video": "002.mp4",
+   "options": {
+    "mur_avis.entree": "cascade"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "respire · une_par_une",
+   "video": "003.mp4",
+   "options": {
+    "mur_avis.entree": "une_par_une"
+   }
+  }
+ ]
+}
