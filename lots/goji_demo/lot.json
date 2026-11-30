@@ -1,0 +1,43 @@
+{
+ "id": "goji_demo",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "goji_demo",
+ "auteur": "logos (Opus) — B13 Gojiberry",
+ "question": "Quelle démo de recherche garder ?",
+ "cree": "2026-11-30T00:58:44+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · recherche_resultats",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "recherche_resultats"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · recherche_resultats:centre=symbole,fond=sombre",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "recherche_resultats.centre=symbole,fond=sombre"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · recherche_degrade",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "recherche_degrade"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "duolingo · recherche_degrade:degrade=marque",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "recherche_degrade.degrade=marque"
+   }
+  }
+ ]
+}
