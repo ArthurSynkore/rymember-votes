@@ -1,0 +1,35 @@
+{
+ "id": "tt_page3d_inclinaison",
+ "type": "",
+ "marque": "bigmamma",
+ "titre": "page3d — inclinaison",
+ "auteur": "titres (Opus)",
+ "question": "Quel inclinaison garder pour le plan page3d ?",
+ "cree": "2026-11-30T00:51:24+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "bigmamma · sol",
+   "video": "001.mp4",
+   "options": {
+    "page3d.inclinaison": "sol"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "bigmamma · mur",
+   "video": "002.mp4",
+   "options": {
+    "page3d.inclinaison": "mur"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · plongee",
+   "video": "003.mp4",
+   "options": {
+    "page3d.inclinaison": "plongee"
+   }
+  }
+ ]
+}
