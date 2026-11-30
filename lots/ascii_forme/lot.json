@@ -1,0 +1,43 @@
+{
+ "id": "ascii_forme",
+ "type": "",
+ "marque": "nomadia",
+ "titre": "ascii — forme",
+ "auteur": "titres (Opus)",
+ "question": "Quel forme garder pour le plan ascii ?",
+ "cree": "2026-11-30T00:01:30+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "nomadia · globe",
+   "video": "001.mp4",
+   "options": {
+    "ascii.forme": "globe"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "nomadia · initiale",
+   "video": "002.mp4",
+   "options": {
+    "ascii.forme": "initiale"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "nomadia · mot",
+   "video": "003.mp4",
+   "options": {
+    "ascii.forme": "mot"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "nomadia · anneau",
+   "video": "004.mp4",
+   "options": {
+    "ascii.forme": "anneau"
+   }
+  }
+ ]
+}
