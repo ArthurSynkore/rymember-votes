@@ -1,0 +1,99 @@
+{
+ "id": "revote_texte",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Revote — texte",
+ "auteur": "page de vote (revote général)",
+ "question": "Ce plan, dans sa version de référence, est-il à garder ? (Jeter = en trop ou mal fait)",
+ "cree": "2026-11-30T00:32:18+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "twitch · titre",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "titre"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "yuka · frappe",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "frappe"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "airbnb_da · phrase_mots",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "phrase_mots"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "bigmamma · mot_cle",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "mot_cle"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "duolingo · mot_geant",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "mot_geant"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "lemlist · mot_forme",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "mot_forme"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "leslipfrancais · mot_surligne",
+   "video": "007.mp4",
+   "options": {
+    "mecanique": "mot_surligne"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "linear · terminal",
+   "video": "008.mp4",
+   "options": {
+    "mecanique": "terminal"
+   }
+  },
+  {
+   "num": 9,
+   "titre": "nomadia · ascii",
+   "video": "009.mp4",
+   "options": {
+    "mecanique": "ascii"
+   }
+  },
+  {
+   "num": 10,
+   "titre": "pennylane · upster_mots",
+   "video": "010.mp4",
+   "options": {
+    "mecanique": "upster_mots"
+   }
+  },
+  {
+   "num": 11,
+   "titre": "poilane · carrousel",
+   "video": "011.mp4",
+   "options": {
+    "mecanique": "carrousel"
+   }
+  }
+ ]
+}
