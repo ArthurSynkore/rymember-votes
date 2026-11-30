@@ -1,0 +1,43 @@
+{
+ "id": "goji_rythme",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "goji_rythme",
+ "auteur": "logos (Opus) — B13 Gojiberry",
+ "question": "Quelle mécanique nerveuse garder ?",
+ "cree": "2026-11-30T00:58:46+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · frappe_bloc",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "frappe_bloc"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · frappe_bloc:fond=clair",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "frappe_bloc.fond=clair"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · compteur:modele=styles,sens=double",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "compteur.modele=styles,sens=double"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "duolingo · compteur:modele=styles,sens=double,style=geant",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "compteur.modele=styles,sens=double,style=geant"
+   }
+  }
+ ]
+}
