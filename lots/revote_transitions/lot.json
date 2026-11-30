@@ -1,0 +1,227 @@
+{
+ "id": "revote_transitions",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Transitions d'agence",
+ "auteur": "lot_transition",
+ "question": "Quelles transitions garder ? (chacune réglée sur la mesure de sa vidéo d'agence)",
+ "cree": "2026-11-30T01:12:35+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · barres · inventé",
+   "video": "001.mp4",
+   "options": {
+    "transition": "barres"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · caret · agence:BUCK Google Vids 34,97 s (tout s'efface, le curseur texte seul clignote 0,33 s, puis la frappe reprend)",
+   "video": "002.mp4",
+   "options": {
+    "transition": "caret"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · carte · agence:Trendtrack / Whoscale (carte qui sort et flotte)",
+   "video": "003.mp4",
+   "options": {
+    "transition": "carte"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "duolingo · chevrons · agence:BUCK Google Vids 5,90 s (file de chevrons en dégradé qui grandissent, le dernier couvre l'écran ; 27 images)",
+   "video": "004.mp4",
+   "options": {
+    "transition": "chevrons"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "lemlist · colonne · agence:Whoscale 5,3 s (colonne qui remplit l'écran en 2 images, vire au blanc en 2, texte trop grand qui se pose en 4)",
+   "video": "005.mp4",
+   "options": {
+    "transition": "colonne"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "leslipfrancais · coupe · agence:loi 2 (coupe sur le mouvement)",
+   "video": "006.mp4",
+   "options": {
+    "transition": "coupe"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "linear · desintegration · agence:buck_coinbase_system_update 24,67 s (colonnes de caractères qui tombent et s'entassent, 0,83 s)",
+   "video": "007.mp4",
+   "options": {
+    "transition": "desintegration"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "nomadia · eclair · agence:loi 7 (Whoscale 3,0 s)",
+   "video": "008.mp4",
+   "options": {
+    "transition": "eclair"
+   }
+  },
+  {
+   "num": 9,
+   "titre": "pennylane · fenetre · agence:Scalead 3,4 s (la scène rétrécit en 6 images dans une fenêtre sur fond nuit)",
+   "video": "009.mp4",
+   "options": {
+    "transition": "fenetre"
+   }
+  },
+  {
+   "num": 10,
+   "titre": "poilane · fondu_flou · agence:Whoscale (mots en fondu flou, étendu au plan)",
+   "video": "010.mp4",
+   "options": {
+    "transition": "fondu_flou"
+   }
+  },
+  {
+   "num": 11,
+   "titre": "spotify · fouette · inventé (whip pan)",
+   "video": "011.mp4",
+   "options": {
+    "transition": "fouette"
+   }
+  },
+  {
+   "num": 12,
+   "titre": "strava · glisse · socle",
+   "video": "012.mp4",
+   "options": {
+    "transition": "glisse"
+   }
+  },
+  {
+   "num": 13,
+   "titre": "stripe · lumiere · inventé (light leak)",
+   "video": "013.mp4",
+   "options": {
+    "transition": "lumiere"
+   }
+  },
+  {
+   "num": 14,
+   "titre": "twitch · masque_biais · inventé",
+   "video": "014.mp4",
+   "options": {
+    "transition": "masque_biais"
+   }
+  },
+  {
+   "num": 15,
+   "titre": "airbnb · mise_au_point · agence:BUCK Google Vids 13,30 s et 57,20 s (arrive flou à 101,4 %, net en 4 images, posé en 14 ; demi-vie 3 images)",
+   "video": "015.mp4",
+   "options": {
+    "transition": "mise_au_point"
+   }
+  },
+  {
+   "num": 16,
+   "titre": "discord · mosaique · inventé",
+   "video": "016.mp4",
+   "options": {
+    "transition": "mosaique"
+   }
+  },
+  {
+   "num": 17,
+   "titre": "dropbox · nuee · agence:Reaply 26,4 s et 53,0 s (taches floues qui changent de couleur, sombre → clair)",
+   "video": "017.mp4",
+   "options": {
+    "transition": "nuee"
+   }
+  },
+  {
+   "num": 18,
+   "titre": "netflix · piece · agence:Elevia 20,6 s (pivot comme une pièce, 6 images ; reflet 16 images après)",
+   "video": "018.mp4",
+   "options": {
+    "transition": "piece"
+   }
+  },
+  {
+   "num": 19,
+   "titre": "qonto · recul · inventé",
+   "video": "019.mp4",
+   "options": {
+    "transition": "recul"
+   }
+  },
+  {
+   "num": 20,
+   "titre": "respire · retrait · agence:BUCK Google Vids 49,15 s (le cadre se rétracte vers un coin, une pastille pousse en face ; 8 images ease-out)",
+   "video": "020.mp4",
+   "options": {
+    "transition": "retrait"
+   }
+  },
+  {
+   "num": 21,
+   "titre": "shopify · rideau · inventé",
+   "video": "021.mp4",
+   "options": {
+    "transition": "rideau"
+   }
+  },
+  {
+   "num": 22,
+   "titre": "yuka · rotation · inventé",
+   "video": "022.mp4",
+   "options": {
+    "transition": "rotation"
+   }
+  },
+  {
+   "num": 23,
+   "titre": "airbnb_da · traits · agence:Upster 2,9 s (barres lumineuses floues qui entrent par les bords puis deviennent l'objet en 4 images)",
+   "video": "023.mp4",
+   "options": {
+    "transition": "traits"
+   }
+  },
+  {
+   "num": 24,
+   "titre": "bigmamma · volet · agence:Whoscale 5,3 s + socle",
+   "video": "024.mp4",
+   "options": {
+    "transition": "volet"
+   }
+  },
+  {
+   "num": 25,
+   "titre": "duolingo · vortex · agence:buck_coinbase_system_update 4,43 s (vortex de code : le plan se tord en tourbillon, 12 images, coupe franche)",
+   "video": "025.mp4",
+   "options": {
+    "transition": "vortex"
+   }
+  },
+  {
+   "num": 26,
+   "titre": "lemlist · zoom_inverse · inventé",
+   "video": "026.mp4",
+   "options": {
+    "transition": "zoom_inverse"
+   }
+  },
+  {
+   "num": 27,
+   "titre": "leslipfrancais · zoom_traverse · agence:Vixaldigital 3,1 s",
+   "video": "027.mp4",
+   "options": {
+    "transition": "zoom_traverse"
+   }
+  }
+ ]
+}
