@@ -6,14 +6,21 @@ permissions:
   contents: write
 concurrency:
   group: index
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   index:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 construire_index.py
       - run: |
           git config user.name "index" && git config user.email "actions@users.noreply.github.com"
-          git add index.json
-          git diff --cached --quiet || (git commit -m "index" && (git push || (git pull --rebase && git push)))
+          # Plusieurs chats poussent en même temps : on repart toujours du dernier état, on reconstruit, on réessaie. Jamais d'échec.
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 construire_index.py
+            git add index.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "index" && git push -q origin HEAD:main && exit 0
+            sleep $((i * 3))
+          done
+          echo "index non poussé après 6 essais : le prochain push le reconstruira"; exit 0
