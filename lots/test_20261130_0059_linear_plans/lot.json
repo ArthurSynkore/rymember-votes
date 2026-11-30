@@ -1,0 +1,287 @@
+{
+ "id": "test_20261130_0059_linear_plans",
+ "type": "test",
+ "marque": "",
+ "titre": "TEST linear — plans",
+ "auteur": "test linear",
+ "question": "Test linear (20 s) : ce plan est-il au niveau agence ? Dis ce qui ne va pas en commentaire.",
+ "cree": "2026-11-30T00:15:19+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "v01 plan 1",
+   "video": "001.mp4",
+   "options": {
+    "plan": "hook_h2",
+    "hook_h2.rythme": "calme",
+    "hook_h2.fond_depart": "clair",
+    "hook_h2.fond_plan": "lueur"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "v01 plan 2",
+   "video": "002.mp4",
+   "options": {
+    "plan": "pile",
+    "pile.compteur": "false",
+    "pile.fond": "sombre",
+    "pile.fond_plan": "aurore",
+    "transition": "eclair"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "v01 plan 3",
+   "video": "003.mp4",
+   "options": {
+    "plan": "demo",
+    "demo.fond": "clair",
+    "demo.fenetre": "claire",
+    "demo.vue": "perspective",
+    "demo.entree": "flotte",
+    "demo.curseur": "accent",
+    "demo.recadrage": "aucun",
+    "demo.clic": "onde",
+    "demo.resultat": "coche",
+    "demo.fond_plan": "aurore",
+    "transition": "zoom_traverse"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "v01 plan 4",
+   "video": "004.mp4",
+   "options": {
+    "plan": "phrase_mots",
+    "phrase_mots.fond": "clair",
+    "phrase_mots.fond_plan": "degrade",
+    "transition": "coupe"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "v01 plan 5",
+   "video": "005.mp4",
+   "options": {
+    "plan": "chiffre",
+    "chiffre.fond_plan": "lueur",
+    "transition": "zoom_inverse"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "v01 plan 6",
+   "video": "006.mp4",
+   "options": {
+    "plan": "logo",
+    "logo.modele": "bulle",
+    "logo.bulle.fond": "clair",
+    "logo.bulle.vitesse": "agence",
+    "logo.bulle.nom": "aucun",
+    "logo.bulle.pastilles": "huit",
+    "logo.bulle.ondes": "quatre",
+    "transition": "lumiere"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "v01 plan 7",
+   "video": "007.mp4",
+   "options": {
+    "plan": "cta",
+    "cta.fond": "accent",
+    "cta.entree": "trait",
+    "cta.motcle": "pastille",
+    "cta.camera": "poussee",
+    "cta.extra": "aucun",
+    "cta.fond_plan": "aurore",
+    "transition": "mosaique"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "v02 plan 1",
+   "video": "008.mp4",
+   "options": {
+    "plan": "hook_h2",
+    "hook_h2.rythme": "dynamique",
+    "hook_h2.fond_depart": "clair",
+    "hook_h2.fond_plan": "lueur"
+   }
+  },
+  {
+   "num": 9,
+   "titre": "v02 plan 2",
+   "video": "009.mp4",
+   "options": {
+    "plan": "pile",
+    "pile.compteur": "true",
+    "pile.fond": "clair",
+    "pile.fond_plan": "aurore",
+    "transition": "volet"
+   }
+  },
+  {
+   "num": 10,
+   "titre": "v02 plan 3",
+   "video": "010.mp4",
+   "options": {
+    "plan": "demo",
+    "demo.fond": "clair",
+    "demo.fenetre": "sombre",
+    "demo.vue": "perspective",
+    "demo.entree": "zoom_flou",
+    "demo.curseur": "accent",
+    "demo.recadrage": "succession",
+    "demo.clic": "onde",
+    "demo.resultat": "notif",
+    "demo.fond_plan": "grain",
+    "transition": "zoom_traverse"
+   }
+  },
+  {
+   "num": 11,
+   "titre": "v02 plan 4",
+   "video": "011.mp4",
+   "options": {
+    "plan": "phrase_mots",
+    "phrase_mots.fond": "clair",
+    "phrase_mots.fond_plan": "lueur",
+    "transition": "mosaique"
+   }
+  },
+  {
+   "num": 12,
+   "titre": "v02 plan 5",
+   "video": "012.mp4",
+   "options": {
+    "plan": "chiffre",
+    "chiffre.fond_plan": "grille",
+    "transition": "barres"
+   }
+  },
+  {
+   "num": 13,
+   "titre": "v02 plan 6",
+   "video": "013.mp4",
+   "options": {
+    "plan": "logo",
+    "logo.modele": "points",
+    "logo.points.fond": "clair",
+    "logo.points.vitesse": "ample",
+    "logo.points.nom": "dessous",
+    "logo.points.particules": "260",
+    "logo.points.forme": "carre",
+    "transition": "fondu_flou"
+   }
+  },
+  {
+   "num": 14,
+   "titre": "v02 plan 7",
+   "video": "014.mp4",
+   "options": {
+    "plan": "cta",
+    "cta.fond": "sombre",
+    "cta.entree": "masque",
+    "cta.motcle": "souligne",
+    "cta.camera": "poussee",
+    "cta.extra": "aucun",
+    "cta.fond_plan": "grain",
+    "transition": "mosaique"
+   }
+  },
+  {
+   "num": 15,
+   "titre": "v03 plan 1",
+   "video": "015.mp4",
+   "options": {
+    "plan": "hook_h2",
+    "hook_h2.rythme": "equilibre",
+    "hook_h2.fond_depart": "sombre",
+    "hook_h2.fond_plan": "aucun"
+   }
+  },
+  {
+   "num": 16,
+   "titre": "v03 plan 2",
+   "video": "016.mp4",
+   "options": {
+    "plan": "pile",
+    "pile.compteur": "false",
+    "pile.fond": "sombre",
+    "pile.fond_plan": "verre",
+    "transition": "volet"
+   }
+  },
+  {
+   "num": 17,
+   "titre": "v03 plan 3",
+   "video": "017.mp4",
+   "options": {
+    "plan": "demo",
+    "demo.fond": "clair",
+    "demo.fenetre": "sombre",
+    "demo.vue": "plongee",
+    "demo.entree": "flotte",
+    "demo.curseur": "sombre",
+    "demo.recadrage": "succession",
+    "demo.clic": "anneau",
+    "demo.resultat": "coche",
+    "demo.fond_plan": "grain",
+    "transition": "zoom_traverse"
+   }
+  },
+  {
+   "num": 18,
+   "titre": "v03 plan 4",
+   "video": "018.mp4",
+   "options": {
+    "plan": "phrase_mots",
+    "phrase_mots.fond": "clair",
+    "phrase_mots.fond_plan": "grille",
+    "transition": "masque_biais"
+   }
+  },
+  {
+   "num": 19,
+   "titre": "v03 plan 5",
+   "video": "019.mp4",
+   "options": {
+    "plan": "chiffre",
+    "chiffre.fond_plan": "aurore",
+    "transition": "traits"
+   }
+  },
+  {
+   "num": 20,
+   "titre": "v03 plan 6",
+   "video": "020.mp4",
+   "options": {
+    "plan": "logo",
+    "logo.modele": "reacteurs",
+    "logo.reacteurs.fond": "accent",
+    "logo.reacteurs.vitesse": "ample",
+    "logo.reacteurs.nom": "dessous",
+    "logo.reacteurs.faisceaux": "accent",
+    "logo.reacteurs.reacteurs": "deux",
+    "transition": "carte"
+   }
+  },
+  {
+   "num": 21,
+   "titre": "v03 plan 7",
+   "video": "021.mp4",
+   "options": {
+    "plan": "cta",
+    "cta.fond": "clair",
+    "cta.entree": "masque",
+    "cta.motcle": "pastille",
+    "cta.camera": "poussee",
+    "cta.extra": "flash",
+    "cta.fond_plan": "aucun",
+    "transition": "traits"
+   }
+  }
+ ]
+}
