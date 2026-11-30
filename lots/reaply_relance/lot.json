@@ -1,0 +1,27 @@
+{
+ "id": "reaply_relance",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "reaply_relance",
+ "auteur": "logos (Opus) — B11 Reaply",
+ "question": "Quelle relance garder ?",
+ "cree": "2026-11-30T00:20:03+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "respire · fumee_coche",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "fumee_coche"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "spotify · fumee_coche:teinte=marque",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "fumee_coche.teinte=marque"
+   }
+  }
+ ]
+}
