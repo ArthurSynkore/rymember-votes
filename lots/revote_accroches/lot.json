@@ -1,0 +1,83 @@
+{
+ "id": "revote_accroches",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Revote — accroches",
+ "auteur": "page de vote (revote général)",
+ "question": "Ce plan, dans sa version de référence, est-il à garder ? (Jeter = en trop ou mal fait)",
+ "cree": "2026-11-30T00:26:07+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "respire · hook",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "hook"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "spotify · hook_h1",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "hook_h1"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "strava · hook_h2",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "hook_h2"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "stripe · hook_h3",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "hook_h3"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "twitch · icones_eparses",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "icones_eparses"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "yuka · recherche",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "recherche"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "airbnb_da · questions",
+   "video": "007.mp4",
+   "options": {
+    "mecanique": "questions"
+   }
+  },
+  {
+   "num": 8,
+   "titre": "bigmamma · eclair",
+   "video": "008.mp4",
+   "options": {
+    "mecanique": "eclair"
+   }
+  },
+  {
+   "num": 9,
+   "titre": "duolingo · coupe_mouvement",
+   "video": "009.mp4",
+   "options": {
+    "mecanique": "coupe_mouvement"
+   }
+  }
+ ]
+}
