@@ -1,0 +1,67 @@
+{
+ "id": "revote_produit",
+ "type": "",
+ "marque": "plusieurs",
+ "titre": "Revote — démo produit",
+ "auteur": "page de vote (revote général)",
+ "question": "Ce plan, dans sa version de référence, est-il à garder ? (Jeter = en trop ou mal fait)",
+ "cree": "2026-11-30T00:47:17+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · demo",
+   "video": "001.mp4",
+   "options": {
+    "mecanique": "demo"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "airbnb_da · reponse_clic",
+   "video": "002.mp4",
+   "options": {
+    "mecanique": "reponse_clic"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "bigmamma · tableau_bord",
+   "video": "003.mp4",
+   "options": {
+    "mecanique": "tableau_bord"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "duolingo · journal",
+   "video": "004.mp4",
+   "options": {
+    "mecanique": "journal"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "lemlist · pile",
+   "video": "005.mp4",
+   "options": {
+    "mecanique": "pile"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "leslipfrancais · upster_ui",
+   "video": "006.mp4",
+   "options": {
+    "mecanique": "upster_ui"
+   }
+  },
+  {
+   "num": 7,
+   "titre": "linear · etape",
+   "video": "007.mp4",
+   "options": {
+    "mecanique": "etape"
+   }
+  }
+ ]
+}
