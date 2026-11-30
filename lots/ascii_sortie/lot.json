@@ -1,0 +1,35 @@
+{
+ "id": "ascii_sortie",
+ "type": "",
+ "marque": "pennylane",
+ "titre": "ascii — sortie",
+ "auteur": "titres (Opus)",
+ "question": "Quel sortie garder pour le plan ascii ?",
+ "cree": "2026-11-30T00:02:08+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "pennylane · aucune",
+   "video": "001.mp4",
+   "options": {
+    "ascii.sortie": "aucune"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "pennylane · pluie",
+   "video": "002.mp4",
+   "options": {
+    "ascii.sortie": "pluie"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "pennylane · vortex",
+   "video": "003.mp4",
+   "options": {
+    "ascii.sortie": "vortex"
+   }
+  }
+ ]
+}
