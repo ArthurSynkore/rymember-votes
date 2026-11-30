@@ -1,0 +1,59 @@
+{
+ "id": "vixal_objets",
+ "type": "",
+ "marque": "yuka",
+ "titre": "Vixaldigital : 6 objets d'interface (B05)",
+ "auteur": "matiere",
+ "question": "Quels objets d'interface de Vixaldigital garder ?",
+ "cree": "2026-11-30T00:51:25+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "yuka · pile_captures",
+   "video": "001.mp4",
+   "options": {
+    "vixal_objets.mecanique": "pile_captures"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "yuka · telephone",
+   "video": "002.mp4",
+   "options": {
+    "vixal_objets.mecanique": "telephone"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "yuka · emojis",
+   "video": "003.mp4",
+   "options": {
+    "vixal_objets.mecanique": "emojis"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "yuka · lecteur",
+   "video": "004.mp4",
+   "options": {
+    "vixal_objets.mecanique": "lecteur"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "yuka · fenetre_rayon",
+   "video": "005.mp4",
+   "options": {
+    "vixal_objets.mecanique": "fenetre_rayon"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "yuka · cible",
+   "video": "006.mp4",
+   "options": {
+    "vixal_objets.mecanique": "cible"
+   }
+  }
+ ]
+}
