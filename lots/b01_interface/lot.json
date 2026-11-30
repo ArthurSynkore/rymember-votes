@@ -1,0 +1,59 @@
+{
+ "id": "b01_interface",
+ "type": "",
+ "marque": "qonto",
+ "titre": "Upster — 6 objets d'interface",
+ "auteur": "page de vote (B01 Upster)",
+ "question": "Quels objets d'interface copiés d'Upster garder ?",
+ "cree": "2026-11-30T00:07:10+00:00",
+ "items": [
+  {
+   "num": 1,
+   "titre": "qonto · compteur",
+   "video": "001.mp4",
+   "options": {
+    "upster_ui.mecanique": "compteur"
+   }
+  },
+  {
+   "num": 2,
+   "titre": "qonto · calendrier",
+   "video": "002.mp4",
+   "options": {
+    "upster_ui.mecanique": "calendrier"
+   }
+  },
+  {
+   "num": 3,
+   "titre": "qonto · portraits",
+   "video": "003.mp4",
+   "options": {
+    "upster_ui.mecanique": "portraits"
+   }
+  },
+  {
+   "num": 4,
+   "titre": "qonto · orbite",
+   "video": "004.mp4",
+   "options": {
+    "upster_ui.mecanique": "orbite"
+   }
+  },
+  {
+   "num": 5,
+   "titre": "qonto · ecrit",
+   "video": "005.mp4",
+   "options": {
+    "upster_ui.mecanique": "ecrit"
+   }
+  },
+  {
+   "num": 6,
+   "titre": "qonto · vague",
+   "video": "006.mp4",
+   "options": {
+    "upster_ui.mecanique": "vague"
+   }
+  }
+ ]
+}
